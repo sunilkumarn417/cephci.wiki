@@ -1,0 +1,1 @@
+CEPH-CI is a framework for testing Red Hat Ceph Storage product builds. It dynamically creates virtual machines and storage volumes within Red Hat's CentralCI OpenStack enviroment, installs and tests Ceph, and then deallocates the resources when complete.
